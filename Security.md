@@ -1,7 +1,7 @@
 # CVE-2017-7494
 "All versions of Samba from 3.5.0 onwards are vulnerable to a remote code execution vulnerability, allowing a malicious client to upload a shared library to a writable share, and then cause the server to load and execute it"
 
-##Upgrade instructions to samba 4.6.4
+## Upgrade instructions to samba 4.6.4 on ubuntu
 
     wget https://download.samba.org/pub/samba/stable/samba-4.6.4.tar.gz
     tar -xzvf samba-4.6.4.tar.gz 
