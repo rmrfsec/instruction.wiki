@@ -15,6 +15,7 @@ if yes, then install libacl1-dev
     sudo apt-get install libacl1-dev 
 
 Again run the configure & other steps
+
     ./configure --sysconfdir=/etc/samba/ --sbindir=/usr/sbin/ --mandir=/usr/share/man/
     make
     sudo make install
