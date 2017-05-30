@@ -1,4 +1,4 @@
-#CVE-2017-7494: 
+# CVE-2017-7494
 "All versions of Samba from 3.5.0 onwards are vulnerable to a remote code execution vulnerability, allowing a malicious client to upload a shared library to a writable share, and then cause the server to load and execute it"
 
 ##Upgrade instructions to samba 4.6.4
@@ -14,6 +14,7 @@ if yes, then install libacl1-dev
 
     sudo apt-get install libacl1-dev 
 
+Again run the configure & other steps
     ./configure --sysconfdir=/etc/samba/ --sbindir=/usr/sbin/ --mandir=/usr/share/man/
     make
     sudo make install
@@ -24,6 +25,8 @@ if yes, then install libacl1-dev
     sec@ubuntu:~$ 
 
 
-##How to verify if the system is non-vulnerable after the upgrade
+## How to verify if the system is non-vulnerable after the upgrade
+
     nmap --script gc-sambacry.nse -p445 <IP Address of your system> 
+
 This will output system is 'Potentiall Vulnerable' if the sambacry vulnerability is detected
