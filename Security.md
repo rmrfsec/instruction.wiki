@@ -9,7 +9,11 @@
     ./configure --sysconfdir=/etc/samba/ --sbindir=/usr/sbin/ --mandir=/usr/share/man/
 
 After the above step, you may encounter error as below
-"samba-4.6.4/source3/wscript:507: error: ACL support not found. Try installing libacl1-dev or libacl-devel.  Otherwise, use --without-acl-support to build without ACL support. ACL support is required to change permissions from Windows clients."
+
+    "samba-4.6.4/source3/wscript:507: error: ACL support not found. Try installing libacl1-dev or libacl-devel.  
+    Otherwise, use --without-acl-support to build without ACL support. ACL support is required to change permissions 
+    from Windows clients."
+
 if yes, then install libacl1-dev 
 
     sudo apt-get install libacl1-dev 
