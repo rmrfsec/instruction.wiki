@@ -22,6 +22,7 @@ Again run the configure & other steps
 
     ./configure --sysconfdir=/etc/samba/ --sbindir=/usr/sbin/ --mandir=/usr/share/man/
     make
+(In case 'make' fails with error target 'all' failed make: *** [all] Error 2, please open Makefile and 'waf configure' above 'waf build')
     sudo make install
     sudo service smbd restart
     
