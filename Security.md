@@ -27,7 +27,9 @@ Again run the configure & other steps
     all:
         $(WAF) configure
         $(WAF) build
-Continue...
+
+Continue... with other steps
+
     sudo make install
     sudo service smbd restart
     
